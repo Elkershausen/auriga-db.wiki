@@ -1,2 +1,1 @@
-Welcome to the auriga-db wiki!
 ここは個人でテストしているaurigaの未実装dbと構築環境を公開しています
