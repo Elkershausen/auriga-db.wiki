@@ -14,6 +14,8 @@ addonでうまく読み込まない場合、item_db2.txt の一番下に追記�
 ## global_db_add.txt<br>
 海外の装備品関連の定義が入っています<br>
 頭装備や衣装装備は使えるようになっています<br>
+![3](https://github.com/Elkershausen/auriga-db/assets/142708953/0809ffef-ac06-4873-af6d-010d0f7d8348)<br>
+sample<br>
 <br>
 ## item_cardtype.txt<br>
 カードとエンチャントアイテムの利用制限について記述しています<br>
