@@ -9,7 +9,8 @@ addonでうまく読み込まない場合、item_db2.txt の一番下に追記�
 ## mob_db_add.txt<br>
 2023-08-15までの定義が入っており、表示されます<br>
 挙動や個別情報は記述していませんが、動作はします<br>
-<br>
+![4](https://github.com/Elkershausen/auriga-db/assets/142708953/0d048174-e824-4b15-8b72-142df0d4fe52)<br>
+sample<br>
 <br>
 ## global_db_add.txt<br>
 海外の装備品関連の定義が入っています<br>
