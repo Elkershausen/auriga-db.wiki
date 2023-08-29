@@ -1,1 +1,1 @@
-Welcome to the auriga-db wiki!
+auriga構築db wikiにようこそ！
